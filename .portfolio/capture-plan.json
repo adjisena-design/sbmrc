@@ -1,0 +1,369 @@
+{
+ "slug": "sbmrc",
+ "base": "http://localhost:8080/",
+ "mask": [],
+ "hideCss": "",
+ "logins": {
+  "en": {
+   "path": "/",
+   "steps": [
+    {
+     "click": "#langsw [data-lang=en]"
+    },
+    {
+     "wait": 500
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hero",
+   "type": "video",
+   "login": "en",
+   "path": "/",
+   "devices": [
+    "desktop",
+    "mobile"
+   ],
+   "settle": 2200,
+   "steps": [
+    {
+     "wait": 2000
+    },
+    {
+     "scroll": 800
+    },
+    {
+     "wait": 900
+    },
+    {
+     "scroll": 800
+    },
+    {
+     "wait": 900
+    },
+    {
+     "scroll": 800
+    },
+    {
+     "wait": 900
+    },
+    {
+     "scroll": 800
+    },
+    {
+     "wait": 1600
+    }
+   ]
+  },
+  {
+   "id": "lang-switch",
+   "type": "video",
+   "path": "/",
+   "devices": [
+    "desktop",
+    "mobile"
+   ],
+   "settle": 3500,
+   "steps": [
+    {
+     "wait": 1500
+    },
+    {
+     "click": "#langsw [data-lang=en]"
+    },
+    {
+     "wait": 2200
+    },
+    {
+     "click": "#langsw [data-lang=id]"
+    },
+    {
+     "wait": 2000
+    },
+    {
+     "click": "#langsw [data-lang=en]"
+    },
+    {
+     "wait": 1800
+    }
+   ]
+  },
+  {
+   "id": "route",
+   "type": "video",
+   "login": "en",
+   "path": "/",
+   "devices": [
+    "desktop"
+   ],
+   "settle": 1200,
+   "before": [
+    {
+     "scroll": "#route"
+    },
+    {
+     "wait": 1500
+    }
+   ],
+   "steps": [
+    {
+     "wait": 1200
+    },
+    {
+     "scroll": 540
+    },
+    {
+     "wait": 600
+    },
+    {
+     "scroll": 540
+    },
+    {
+     "wait": 600
+    },
+    {
+     "scroll": 540
+    },
+    {
+     "wait": 600
+    },
+    {
+     "scroll": 540
+    },
+    {
+     "wait": 600
+    },
+    {
+     "wait": 1200
+    }
+   ]
+  },
+  {
+   "id": "route",
+   "type": "video",
+   "login": "en",
+   "path": "/",
+   "devices": [
+    "mobile"
+   ],
+   "settle": 1200,
+   "before": [
+    {
+     "scroll": "#route"
+    },
+    {
+     "wait": 1500
+    }
+   ],
+   "steps": [
+    {
+     "wait": 1200
+    },
+    {
+     "scroll": 250
+    },
+    {
+     "wait": 700
+    },
+    {
+     "scroll": 250
+    },
+    {
+     "wait": 700
+    },
+    {
+     "scroll": 250
+    },
+    {
+     "wait": 700
+    },
+    {
+     "scroll": 250
+    },
+    {
+     "wait": 700
+    },
+    {
+     "wait": 1200
+    }
+   ]
+  },
+  {
+   "id": "dana",
+   "type": "video",
+   "login": "en",
+   "path": "/",
+   "devices": [
+    "desktop",
+    "mobile"
+   ],
+   "settle": 800,
+   "before": [
+    {
+     "goto": "/#dana"
+    },
+    {
+     "wait": 800
+    },
+    {
+     "scroll": -600
+    },
+    {
+     "wait": 1200
+    }
+   ],
+   "steps": [
+    {
+     "wait": 800
+    },
+    {
+     "scroll": "#dana"
+    },
+    {
+     "wait": 2600
+    },
+    {
+     "scroll": "#units"
+    },
+    {
+     "wait": 2400
+    },
+    {
+     "scroll": 500
+    },
+    {
+     "wait": 1600
+    }
+   ]
+  },
+  {
+   "id": "runners",
+   "type": "video",
+   "login": "en",
+   "path": "/",
+   "devices": [
+    "desktop",
+    "mobile"
+   ],
+   "settle": 800,
+   "before": [
+    {
+     "scroll": "#runners"
+    },
+    {
+     "wait": 1500
+    }
+   ],
+   "steps": [
+    {
+     "wait": 1200
+    },
+    {
+     "click": "#runners .team-hd >> nth=6"
+    },
+    {
+     "wait": 1500
+    },
+    {
+     "scroll": 450
+    },
+    {
+     "wait": 1200
+    },
+    {
+     "scroll": 450
+    },
+    {
+     "wait": 1000
+    },
+    {
+     "scroll": -700
+    },
+    {
+     "wait": 600
+    },
+    {
+     "click": "#runners .team-hd >> nth=2"
+    },
+    {
+     "wait": 1800
+    }
+   ]
+  },
+  {
+   "id": "lpj",
+   "type": "video",
+   "login": "en",
+   "path": "/",
+   "devices": [
+    "desktop",
+    "mobile"
+   ],
+   "settle": 800,
+   "before": [
+    {
+     "scroll": "#lpj"
+    },
+    {
+     "wait": 1800
+    }
+   ],
+   "steps": [
+    {
+     "wait": 2000
+    },
+    {
+     "click": "#lpNext"
+    },
+    {
+     "wait": 1700
+    },
+    {
+     "click": "#lpChips [data-p='9']"
+    },
+    {
+     "wait": 2600
+    }
+   ],
+   "seconds": 8
+  },
+  {
+   "id": "closing",
+   "type": "video",
+   "login": "en",
+   "path": "/",
+   "devices": [
+    "desktop",
+    "mobile"
+   ],
+   "settle": 800,
+   "before": [
+    {
+     "scroll": "#partners"
+    },
+    {
+     "wait": 1500
+    }
+   ],
+   "steps": [
+    {
+     "wait": 1500
+    },
+    {
+     "scroll": "#memoriam"
+    },
+    {
+     "wait": 3200
+    },
+    {
+     "scroll": "bottom"
+    },
+    {
+     "wait": 1800
+    }
+   ]
+  }
+ ]
+}
